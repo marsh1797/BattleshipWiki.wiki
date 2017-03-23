@@ -8,7 +8,7 @@
 
 **Title of the Game:**
 Battleships
-![](wiki/Desert.jpg)
+
 
 ***
 
