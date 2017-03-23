@@ -13,7 +13,7 @@ Battleships
 ***
 
 # 2) Overview of the gameplay
-
+A multiple player guessing game. Players are required to locate their ship location and destroy it, the player who destroy the opponent ship completely wins.
 ***
 
 # 3) Game screens and flow
