@@ -9,7 +9,7 @@
 **Title of the Game:**
 Battleships
 
-
+![](wiki/battleship.jpg)
 ***
 
 # 2) Overview of the gameplay
