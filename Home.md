@@ -24,7 +24,10 @@ The initial game screen shows the grid system of the player and the opponent's i
 
 ***
 # 5) Gameplay
-
+## Game Rules:
+Players:2
+Goal: To sink all of your opponent's ships by correctly guessing their location.
+Each player is provided with a 10x10 grid game board and 10 different sizes of ships (4 1x1 ships, 3 2x1 ships, 2 3x1 ships and 1 4x1 ship) as shown in the figure below. Before the game starts, each player is allowed to randomize or arrange all the ships within the gameboard.  
 ***
 
 # 6) Assets
