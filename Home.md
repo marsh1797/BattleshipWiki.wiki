@@ -27,7 +27,7 @@ The initial game screen shows the grid system of the player and the opponent's i
 # 5) Gameplay
 ## Game Rules:
 
-**Players:**2
+**Players:** 2
 
 **Goal:** To sink all of your opponent's ships by correctly guessing their location.
 
