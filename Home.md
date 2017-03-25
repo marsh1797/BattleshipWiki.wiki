@@ -27,9 +27,9 @@ The initial game screen shows the grid system of the player and the opponent's i
 # 5) Gameplay
 ## Game Rules:
 
-Players:2
+**Players:**2
 
-Goal: To sink all of your opponent's ships by correctly guessing their location.
+**Goal:** To sink all of your opponent's ships by correctly guessing their location.
 
 Each player is provided with a 10x10 grid game board and 10 different sizes of ships (4 1x1 ships, 3 2x1 ships, 2 3x1 ships and 1 4x1 ship) as shown in the figure below. 
 ![](wiki/grid.jpg)
@@ -40,7 +40,7 @@ Each ship occupies a number of consecutive squares on the grid. The ships can be
 Each player takes turns firing a shot on the opponent's ships. One player can get consecutively chances to attack if the player has correctly guessed the location of the opponent's ships. The game system marks the grid with a red cross "X" for hits (![](wiki/hit.jpg)) and a dot "." for misses (![](wiki/miss.jpg)) to keep track of the player's guess. Everytime each ship gets destroyed, the result is recorded right beside the gameboard as shown in the figure below.
 ![](wiki/result.jpg) 
 
-Victory: The first player who sinks all of the opponent's ships wins the game.
+**Victory:** The first player who sinks all of the opponent's ships wins the game.
 
 ***
 
