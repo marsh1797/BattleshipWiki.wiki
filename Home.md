@@ -22,7 +22,9 @@ The initial game screen shows the grid system of the player and the opponent's i
 ***
 
 # 4) User Interface
-
+![](wiki/interface.jpg)
+interface of this battleship was very simple and clean, the grid represent the user game board and the blue boxes represent their ship.
+There is not much colour in this game and it is a san-serif font with appropriate font size.
 ***
 # 5) Gameplay
 ## Game Rules:
