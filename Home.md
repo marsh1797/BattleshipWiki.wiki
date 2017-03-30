@@ -47,3 +47,11 @@ Each player takes turns firing a shot on the opponent's ships. One player can ge
 ***
 
 # 6) Assets
+
+This game uses several files of attachment such as images in order to display what is needed in the interface for user interaction. For example in the game, image such as the grid.jpg is attach to display the grid for users to interact. Besides the "X" and "." seen in the gameplay are from hit.jpg and miss.jpg which were also used to interact with the user.
+
+List of Assets
+* grid.jpg
+* hit.jpg
+* miss.jpg
+
